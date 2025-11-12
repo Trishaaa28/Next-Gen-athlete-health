@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Prediction Result</title>
+</head>
+<body>
+    <h1>Prediction Result for {{ player }} ({{ team }})</h1>
+    <p><strong>Injury Type:</strong> {{ injury }}</p>
+    <p><strong>Estimated Injury Duration:</strong> {{ duration }} weeks</p>
+    <hr>
+    <h2>Predictions</h2>
+    <ul>
+        <li>MLP Model Injury Risk: {{ 'High' if mlp_pred == 1 else 'Low' }}</li>
+        <li>LSTM Model Injury Risk: {{ 'High' if lstm_pred == 1 else 'Low' }}</li>
+        <li>Logistic Regression Injury Risk: {{ 'High' if lr_pred == 1 else 'Low' }}</li>
+    </ul>
+    <hr>
+    <h2>Recommendations</h2>
+    <p>{{ recommendations }}</p>
+    <a href="/">Predict Another Player</a>
+</body>
+</html>

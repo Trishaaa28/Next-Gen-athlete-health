@@ -1,0 +1,40 @@
+{% extends 'base.html' %}
+{% block content %}
+<div class="container py-5">
+  <h2 class="mb-4 text-center">About the Platform</h2>
+
+  <div class="row align-items-center mb-5">
+    <div class="col-md-6">
+      <img src="{{ url_for('static', filename='img/ai_athlete.jpg') }}" class="img-fluid rounded shadow" alt="AI-powered Athlete Monitoring">
+    </div>
+    <div class="col-md-6">
+      <h4 class="fw-bold">AI for Injury Prevention</h4>
+      <p>This platform uses cutting-edge AI and deep learning to predict injury risks by analyzing match intensity, recovery trends, and player workload in real-time. With explainable ML, every prediction is backed by transparent reasoning.</p>
+    </div>
+  </div>
+
+  <div class="row align-items-center mb-5 flex-md-row-reverse">
+    <div class="col-md-6">
+      <img src="{{ url_for('static', filename='img/team_analytics.jpg') }}" class="img-fluid rounded shadow" alt="Team Strategy">
+    </div>
+    <div class="col-md-6">
+      <h4 class="fw-bold">Team Strategy & Performance Intelligence</h4>
+      <p>Understand how player injuries affect team formations, substitutions, and win probabilities. Optimize lineups and reduce risks with strategic insights driven by data.</p>
+    </div>
+  </div>
+
+  <div class="row align-items-center mb-5">
+    <div class="col-md-6">
+      <img src="{{ url_for('static', filename='img/health_dashboard.jpg') }}" class="img-fluid rounded shadow" alt="Player Health Dashboard">
+    </div>
+    <div class="col-md-6">
+      <h4 class="fw-bold">Real-Time Monitoring</h4>
+      <p>Interactive dashboards allow coaches and physios to monitor training spikes, fatigue levels, and recovery needs — all from one integrated interface.</p>
+    </div>
+  </div>
+
+  <div class="text-center mt-5">
+    <a href="/predict" class="btn btn-primary btn-lg">Try Prediction Now</a>
+  </div>
+</div>
+{% endblock %}

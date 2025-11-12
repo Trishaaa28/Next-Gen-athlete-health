@@ -1,0 +1,8 @@
+flask
+joblib
+pandas
+numpy
+matplotlib
+tensorflow
+shap
+plotly

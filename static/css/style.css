@@ -1,0 +1,106 @@
+body {
+    background: linear-gradient(to right, #e0eafc, #cfdef3);
+    font-family: 'Poppins', sans-serif;
+    margin: 0;
+    padding: 0;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+.container {
+    flex: 1;
+}
+
+h1, h2, h3, h4, h5 {
+    color: #1c2331;
+    font-weight: 600;
+}
+
+.navbar {
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    background: linear-gradient(to right, #141e30, #243b55);
+}
+
+.navbar-brand, .nav-link {
+    color: #ffffff !important;
+    font-weight: 500;
+    transition: color 0.3s;
+}
+
+.nav-link:hover {
+    color: #ffdd57 !important;
+}
+
+footer {
+    background-color: #141e30;
+    color: #ffffff;
+    text-align: center;
+    padding: 15px;
+    margin-top: auto;
+    font-size: 14px;
+}
+
+.btn-primary {
+    background-color: #0057b8;
+    border-color: #004ea1;
+    font-weight: 500;
+    transition: background-color 0.3s, transform 0.2s;
+}
+
+.btn-primary:hover {
+    background-color: #004ea1;
+    transform: scale(1.05);
+}
+
+.btn-success {
+    background-color: #28a745;
+    border-color: #218838;
+    font-weight: 500;
+}
+
+.btn-success:hover {
+    background-color: #218838;
+    transform: scale(1.05);
+}
+
+.alert {
+    border-radius: 10px;
+    font-size: 16px;
+    font-weight: 500;
+}
+
+form label {
+    font-weight: 500;
+    color: #2c3e50;
+}
+
+input.form-control {
+    border-radius: 8px;
+    border: 1px solid #ced4da;
+    padding: 10px;
+    transition: border-color 0.3s;
+}
+
+input.form-control:focus {
+    border-color: #0057b8;
+    box-shadow: 0 0 8px rgba(0, 87, 184, 0.25);
+    outline: none;
+}
+
+img {
+    max-width: 100%;
+    border-radius: 10px;
+    margin-top: 20px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+/* Floating button for JS */
+button.btn.position-fixed {
+    z-index: 999;
+    border-radius: 50%;
+    width: 50px;
+    height: 50px;
+    font-size: 18px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+}

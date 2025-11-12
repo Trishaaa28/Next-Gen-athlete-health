@@ -1,0 +1,67 @@
+{% extends 'base.html' %}
+{% block content %}
+<h2>Injury Risk Prediction</h2>
+<form method="POST" class="row g-3 mt-3">
+  <div class="col-md-6">
+    <label>Age</label>
+    <input type="number" step="any" class="form-control" name="Age" required>
+  </div>
+  <div class="col-md-6">
+    <label>FIFA Rating</label>
+    <input type="number" step="any" class="form-control" name="FIFA" required>
+  </div>
+  <div class="col-md-6">
+    <label>Before Rating</label>
+    <input type="number" step="any" class="form-control" name="before_rating" required>
+  </div>
+  <div class="col-md-6">
+    <label>After Rating</label>
+    <input type="number" step="any" class="form-control" name="after_rating" required>
+  </div>
+  <div class="col-md-6">
+    <label>Rating Drop</label>
+    <input type="number" step="any" class="form-control" name="rating_drop" required>
+  </div>
+  <div class="col-md-6">
+    <label>Team Name</label>
+    <select class="form-select" name="Team" required>
+      <option value="0">Team A</option>
+      <option value="1">Team B</option>
+      <option value="2">Team C</option>
+    </select>
+  </div>
+  <div class="col-md-6">
+    <label>Position</label>
+    <select class="form-select" name="Position" required>
+      <option value="0">Goalkeeper</option>
+      <option value="1">Defender</option>
+      <option value="2">Midfielder</option>
+      <option value="3">Forward</option>
+    </select>
+  </div>
+  <div class="col-md-6">
+    <label>Injury Type</label>
+    <select class="form-select" name="Injury" required>
+      <option value="0">Muscle</option>
+      <option value="1">Ligament</option>
+      <option value="2">Fracture</option>
+      <option value="3">Other</option>
+    </select>
+  </div>
+  <div class="col-12">
+    <button type="submit" class="btn btn-success">Predict</button>
+  </div>
+</form>
+
+{% if prediction %}
+  <div class="alert alert-info mt-4">
+    <h4>Prediction Result:</h4>
+    <p>{{ prediction }}</p>
+  </div>
+{% endif %}
+
+{% if explanation_plot %}
+  <h5 class="mt-4">Model Explanation (SHAP)</h5>
+  <img src="data:image/png;base64,{{ explanation_plot }}" class="img-fluid rounded shadow">
+{% endif %}
+{% endblock %}

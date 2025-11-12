@@ -1,0 +1,28 @@
+{% extends 'base.html' %}
+{% block content %}
+<div class="text-center">
+    <img src="/static/img/athlete_banner.jpg" alt="Athlete Performance" class="img-fluid rounded shadow mb-4" style="max-height: 400px; object-fit: cover;">
+    <h1 class="display-5 fw-bold">Next-Gen Athlete Health & Performance Intelligence Platform</h1>
+    <p class="lead mt-3" id="typing-text">Predict injuries, monitor performance, and enhance player longevity with data-driven intelligence.</p>
+    <a href="/predict" class="btn btn-primary btn-lg mt-4">Start Prediction</a>
+</div>
+<script>
+    document.addEventListener("DOMContentLoaded", function() {
+        const text = "Predict injuries, monitor performance, and enhance player longevity with data-driven intelligence.";
+        let i = 0;
+        const speed = 30;
+        const typingText = document.getElementById("typing-text");
+        typingText.innerHTML = "";
+
+        function typeWriter() {
+            if (i < text.length) {
+                typingText.innerHTML += text.charAt(i);
+                i++;
+                setTimeout(typeWriter, speed);
+            }
+        }
+
+        typeWriter();
+    });
+</script>
+{% endblock %}

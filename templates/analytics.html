@@ -1,0 +1,13 @@
+{% extends 'base.html' %}
+{% block content %}
+<h2 class="mb-4">Analytics Dashboard</h2>
+<div class="mb-4">
+  {{ graph1 | safe }}
+</div>
+<div class="mb-4">
+  {{ graph2 | safe }}
+</div>
+<div class="mb-4">
+  {{ graph3 | safe }}
+</div>
+{% endblock %}
